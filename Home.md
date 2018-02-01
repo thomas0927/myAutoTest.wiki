@@ -28,7 +28,7 @@ Welcome to the myAutoTest wiki!
 	 * @version     1.0
 	 * @date        2018年1月11日下午9:05:34
 	 */
-	@Test(timeOut=2000,dataProvider="**dataProvider_req**",dataProviderClass=**TestDemoDataProvider.class**)
+	@Test(timeOut=2000,dataProvider="dataProvider_req",dataProviderClass=TestDemoDataProvider.class)
 	public void testUseCase(Object[] params) throws Exception {
 		assembleData(params);
 		String result = getJsonPost(reqParams);
@@ -56,7 +56,7 @@ Welcome to the myAutoTest wiki!
 	 * @version 1.0
 	 * @date 2015年8月10日下午4:08:41
 	 */
-	@DataProvider(name = "**dataProvider_req**")
+	@DataProvider(name = "dataProvider_req")
 	public static Object[][] reqData() throws Exception {
 		//RS to object
 		return new Object[][] {
